@@ -6,6 +6,7 @@ authors:
   - alias: v1nayh3g
 license: MIT
 repository-code: "https://github.com/v1nayh3g/seeing-speech"
+doi: "10.5281/zenodo.24747812"
 keywords:
   - real-time MRI
   - speech production
