@@ -1,0 +1,12 @@
+{
+  "title": "Seeing Speech: few-shot vocal tract segmentation, frame selection and speech recognition from real-time MRI",
+  "description": "Three small, reproducible projects on real-time MRI of speech: (1) how many labelled frames a new speaker needs for vocal tract segmentation (re-implementation of an ICASSP 2025 paper), (2) whether smart frame selection beats random selection at tiny labelling budgets, and (3) recognising vowel-consonant-vowel sounds from MRI video versus vocal tract contours. Includes code, results and figures; the MRI data is not included.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [{"name": "v1nayh3g"}],
+  "keywords": ["real-time MRI", "speech production", "vocal tract segmentation", "few-shot learning", "active learning"],
+  "related_identifiers": [
+    {"identifier": "arXiv:2502.14418", "relation": "isSupplementTo", "scheme": "arxiv"},
+    {"identifier": "https://huggingface.co/v1nayh3g/seeing-speech-unet", "relation": "isSupplementedBy", "scheme": "url"}
+  ]
+}

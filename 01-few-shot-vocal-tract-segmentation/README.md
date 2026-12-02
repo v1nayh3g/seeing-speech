@@ -47,6 +47,12 @@ boundary the expert drew:
 | **Test** | F5, M5 | videos 13–15 (never seen) |
 | Upper bound ("matched") | F5, M5 | videos 1–8 (+9–10 validation) |
 
+## Pretrained models
+
+All 14 trained U-Nets (the 12 base models, the matched model, and the best fine-tuned one at Dice 0.970)
+are on Hugging Face: **[v1nayh3g/seeing-speech-unet](https://huggingface.co/v1nayh3g/seeing-speech-unet)**,
+with a three-line loading example. Fine-tune a base model on a few frames of your own speaker with `finetune.py`.
+
 ## Run it
 
 ```bash

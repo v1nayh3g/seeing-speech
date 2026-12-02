@@ -3,6 +3,10 @@
 **Three small projects on real-time MRI of people talking:** outline the vocal tract with very few labels,
 choose which frames are worth labelling, then read the spoken sound from its shape.
 
+[![Models on Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Models-seeing--speech--unet-yellow)](https://huggingface.co/v1nayh3g/seeing-speech-unet)
+[![Paper](https://img.shields.io/badge/ICASSP%202025-arXiv%3A2502.14418-b31b1b)](https://arxiv.org/abs/2502.14418)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 <p align="center"><img src="01-few-shot-vocal-tract-segmentation/figures/hero.gif" width="520" alt="Animated MRI of a person speaking with the model's outlines of the lips, tongue and throat."></p>
 
 Real-time MRI films the inside of the head while someone speaks: tongue, lips, palate, velum and throat,

@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the ICASSP 2025 paper below."
+title: "Seeing Speech: few-shot vocal tract segmentation, frame selection and speech recognition from real-time MRI"
+type: software
+authors:
+  - alias: v1nayh3g
+license: MIT
+repository-code: "https://github.com/v1nayh3g/seeing-speech"
+keywords:
+  - real-time MRI
+  - speech production
+  - vocal tract segmentation
+  - few-shot learning
+  - active learning
+preferred-citation:
+  type: conference-paper
+  title: "Role of the Pretraining and the Adaptation Data Sizes for Low-Resource Real-Time MRI Video Segmentation"
+  authors:
+    - family-names: Tholan
+      given-names: Masoud Thajudeen
+    - family-names: Hegde
+      given-names: Vinayaka
+    - family-names: Sharma
+      given-names: Chetan
+    - family-names: Ghosh
+      given-names: Prasanta Kumar
+  collection-title: "IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)"
+  year: 2025
+  identifiers:
+    - type: other
+      value: "arXiv:2502.14418"
