@@ -1,6 +1,6 @@
 # Seeing Speech
 
-**Three small projects on real-time MRI of people talking:** outline the vocal tract with very few labels,
+Three small projects on real-time MRI of people talking: outline the vocal tract with very few labels,
 choose which frames are worth labelling, then read the spoken sound from its shape.
 
 [![Models on Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Models-seeing--speech--unet-yellow)](https://huggingface.co/v1nayh3g/seeing-speech-unet)
@@ -22,7 +22,7 @@ someone has to outline the airway in every frame, and that's the expensive part.
 | **2** | [Which frames should you label?](02-which-frames-to-label) | With a budget of 1–10 frames, does choosing them smartly beat picking at random? | No: every strategy is within about 1 Dice point of random, and labelling the frames the model is least sure about is worst. Spread labels evenly. |
 | **3** | [Reading speech from MRI](03-reading-speech-from-mri) | Can a model tell *aba* from *apa* from MRI alone, for speakers it has never seen? | Outlines alone name the sound 86% of the time (chance 6%) vs. 31% from raw video. Shape carries nearly everything, even voicing. |
 
-**How they connect:** project 3 shows the vocal tract's outline is what matters → project 1 shows you can get
+How they connect: project 3 shows the vocal tract's outline is what matters → project 1 shows you can get
 accurate outlines for a new speaker from a handful of labelled frames → project 2 shows you don't need a clever
 method to choose those frames.
 
